@@ -12,8 +12,8 @@ never interleaved into upstream files.
 |---|---|---|
 | `tmw/bot-mode/` | `KINDdom-m3TA/Hermes-Bot-Mode-tmw` | Desktop plugin: named-bot roster, per-bot chats/avatars/routines, bot-to-bot messaging, @mentions — plus the **M3ta Machine Control MCP** server (`127.0.0.1:7337/mcp`) and **WebMCP Mission Control** (`/mission-control`) bridge for MetaHuman OS |
 | `tmw/agency-profiles/` | `KINDdom-m3TA/hermes-agency-tmw` | 83 curated professional agent profiles with bundled skills, routing metadata, and collaboration rules for Hermes Agent |
-| `tmw/dashboard-studio/` | `Kingdom-UV-M3ta/hermes-studio-m3ta-way` | *(pending M3ta's pick)* Vue/TS web dashboard: multi-platform AI chat, session management, scheduled jobs, usage analytics |
-| `tmw/dashboard-webui/` | `Kingdom-UV-M3ta/hermes-webui-tmw` | *(pending M3ta's pick)* Python API + web UI for using Hermes Agent from web/phone |
+| `tmw/dashboard-studio/` | `Kingdom-UV-M3ta/hermes-studio-m3ta-way` | Vue/TS web dashboard monorepo (client, desktop, server, skills, website): multi-platform AI chat, session management, scheduled jobs, usage analytics |
+| `tmw/dashboard-webui/` | `Kingdom-UV-M3ta/hermes-webui-tmw` | Python API + web UI (`api/`, `static/`, `server.py`, docker-compose): use Hermes Agent from web/phone |
 
 ## Rules for this overlay
 

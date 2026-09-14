@@ -11,8 +11,8 @@ Upstream Hermes Agent files are untouched by this consolidation.
 |---|---|---|---|
 | `KINDdom-m3TA/Hermes-Bot-Mode-tmw` | `tmw/bot-mode/` | 23 | Bot Mode desktop plugin (`plugin.js`) + M3ta Machine Control MCP (`m3ta-machine-control-mcp/`: MCP at `127.0.0.1:7337/mcp`, WebMCP Mission Control at `/mission-control`, launchd + local installers, security model + tests) |
 | `KINDdom-m3TA/hermes-agency-tmw` | `tmw/agency-profiles/` | 660 | 83 professional agent profiles, bundled skills, routing metadata, evals, sources, install/validate tooling |
-| `Kingdom-UV-M3ta/hermes-studio-m3ta-way` | `tmw/dashboard-studio/` | — | **PENDING M3ta's pick.** Vue/TS dashboard: multi-platform AI chat, session management, scheduled jobs, usage analytics |
-| `Kingdom-UV-M3ta/hermes-webui-tmw` | `tmw/dashboard-webui/` | — | **PENDING M3ta's pick.** Python API + web UI for Hermes Agent over web/phone |
+| `Kingdom-UV-M3ta/hermes-studio-m3ta-way` | `tmw/dashboard-studio/` | 1,503 | Vue/TS dashboard monorepo (packages: client, desktop, ekko-agent, esp32-c3, server, skills, website): multi-platform AI chat, session management, scheduled jobs, usage analytics |
+| `Kingdom-UV-M3ta/hermes-webui-tmw` | `tmw/dashboard-webui/` | 1,632 | Python API + web UI (`api/`, `static/`, `server.py`, docker-compose): use Hermes Agent from web/phone |
 | `Kingdom-UV-M3ta/M3taz-hermes-agent` | not merged | — | Older upstream snapshot (commits through 2026-07-05), no unique content; fully superseded by this repo's newer upstream snapshot. Kept as-is on GitHub for history; no merge needed. |
 
 ## Guarantees
@@ -25,8 +25,7 @@ Upstream Hermes Agent files are untouched by this consolidation.
 
 ## Still open
 
-1. Dashboard pick: `tmw/dashboard-studio/`, `tmw/dashboard-webui/`, or both.
-2. Push to `KINDdom-m3TA/hermes-agent-TMW` — needs M3ta's approval.
+1. Push to `KINDdom-m3TA/hermes-agent-TMW` — needs M3ta's approval.
 3. Optional later: archive the emptied source repos on GitHub (Bot-Mode,
    agency, studio, webui) with a pointer to this canonical repo. M3taz-hermes-agent
    stays as historical snapshot unless M3ta says otherwise.
